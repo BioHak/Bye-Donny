@@ -1,0 +1,79 @@
+{
+  "manifest_version": 3,
+  "name": "Bye, Donny!",
+  "version": "1.2.1",
+  "description": "Hide Trump-centric stories from supported news sites until you're ready for them.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://nytimes.com/*",
+    "https://www.nytimes.com/*",
+    "https://reuters.com/*",
+    "https://www.reuters.com/*",
+    "https://inquirer.com/*",
+    "https://www.inquirer.com/*",
+    "https://philly.com/*",
+    "https://www.philly.com/*",
+    "https://wsj.com/*",
+    "https://www.wsj.com/*",
+    "https://washingtonpost.com/*",
+    "https://www.washingtonpost.com/*",
+    "https://apnews.com/*",
+    "https://www.apnews.com/*",
+    "https://cnn.com/*",
+    "https://www.cnn.com/*",
+    "https://nbcnews.com/*",
+    "https://www.nbcnews.com/*",
+    "https://cbsnews.com/*",
+    "https://www.cbsnews.com/*",
+    "https://abcnews.go.com/*",
+    "https://npr.org/*",
+    "https://www.npr.org/*",
+    "https://usatoday.com/*",
+    "https://www.usatoday.com/*",
+    "https://foxnews.com/*",
+    "https://www.foxnews.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://nytimes.com/*",
+        "https://www.nytimes.com/*",
+        "https://reuters.com/*",
+        "https://www.reuters.com/*",
+        "https://inquirer.com/*",
+        "https://www.inquirer.com/*",
+        "https://philly.com/*",
+        "https://www.philly.com/*",
+        "https://wsj.com/*",
+        "https://www.wsj.com/*",
+        "https://washingtonpost.com/*",
+        "https://www.washingtonpost.com/*",
+        "https://apnews.com/*",
+        "https://www.apnews.com/*",
+        "https://cnn.com/*",
+        "https://www.cnn.com/*",
+        "https://nbcnews.com/*",
+        "https://www.nbcnews.com/*",
+        "https://cbsnews.com/*",
+        "https://www.cbsnews.com/*",
+        "https://abcnews.go.com/*",
+        "https://npr.org/*",
+        "https://www.npr.org/*",
+        "https://usatoday.com/*",
+        "https://www.usatoday.com/*",
+        "https://foxnews.com/*",
+        "https://www.foxnews.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Bye, Donny!"
+  }
+}
